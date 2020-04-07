@@ -1,0 +1,1 @@
+Marktanalyse: https://www.ksta.de/koeln/coronakrise-hier-koennen-sich-koelner-helfen-lassen---oder-unterstuetzung-anbieten-36414074
