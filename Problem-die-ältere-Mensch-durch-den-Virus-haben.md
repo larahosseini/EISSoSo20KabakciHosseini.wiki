@@ -1,0 +1,16 @@
+- Einkaufen gehen
+- Medikamente besorgen 
+- Hunde Besitzer, Gassi gehen
+- Soziale Kontakte 
+- eine Möglichkeit der Beschäftigung anbieten 
+- die tägliche Routine 
+- variationen an Mahlzeiten 
+- Frisör besuche 
+- Digitale Medien 
+- Bücher, Zeitschriften, Zeitungen evtl. E-Books
+- Sportaktivitäten 
+- Spiele, Brettspiele, Karten 
+- Schutzbekleidung, Masken, Handschuhe 
+- Desinfektionsmittel
+- Notwenige Ärztebesuche
+- Haushaltshilfe 
