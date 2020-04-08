@@ -18,9 +18,12 @@
 
 # Zielgruppe 
 
-Es zählen Menschen zur Risikogrupp, 
+Diese Menschen zählen als Risikogruppe, 
 - ältere Menschen ab 50/60 Jahren
 - ältere Menschen mit Grunderkrankungen 
 - Menschen mit Grunderkrankungen wie Herzkreislaufstörungen, Diabetes, Atemwegserkrankungen, Leber-, Niere- oder Krebserkrankungen – unabhängig vom Alter
 - Menschen mit unterdrücktem Immunsystem (also einer Immunschwäche)
 - Menschen, die gewisse Medikamente einnehmen, die die Immunabwehr unterdrücken (wie z.B. Cortison)
+
+
+"In Deutschland sind heute 22 Millionen Menschen 60 Jahre und älter, das ist mehr als jeder Vierte."
