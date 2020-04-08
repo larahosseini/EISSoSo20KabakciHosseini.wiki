@@ -19,8 +19,8 @@
 # Zielgruppe 
 
 Es zählen Menschen zur Risikogrupp, 
--ältere Menschen ab 50/60 Jahren
--ältere Menschen mit Grunderkrankungen 
--Menschen mit Grunderkrankungen wie Herzkreislaufstörungen, Diabetes, Atemwegserkrankungen, Leber-, Niere- oder Krebserkrankungen – unabhängig vom Alter
--Menschen mit unterdrücktem Immunsystem (also einer Immunschwäche)
--Menschen, die gewisse Medikamente einnehmen, die die Immunabwehr unterdrücken (wie z.B. Cortison)
+- ältere Menschen ab 50/60 Jahren
+- ältere Menschen mit Grunderkrankungen 
+- Menschen mit Grunderkrankungen wie Herzkreislaufstörungen, Diabetes, Atemwegserkrankungen, Leber-, Niere- oder Krebserkrankungen – unabhängig vom Alter
+- Menschen mit unterdrücktem Immunsystem (also einer Immunschwäche)
+- Menschen, die gewisse Medikamente einnehmen, die die Immunabwehr unterdrücken (wie z.B. Cortison)
