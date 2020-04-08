@@ -11,7 +11,7 @@ Auch das studentische Projekt „The Butterfly Effect“ will ältere und vorerk
 
 Mit „Gemeinsam gegen Corona“ hat das Kölner Digitalunternehmen „Rockethome“ ein Hilfsnetzwerk installiert, bei dem Bedürftige und Hilfsbereite unkompliziert zusammenfinden können. Mittlerweile haben sich 16 Unternehmen und zahlreiche Ehrenamtliche der Initiative angeschlossen. http://coronahilfe-start.de
 
-Es gibt viele verschiedene Möglichkeiten die auf die schnelle ins leben gerufen worden. 
+Es gibt viele verschiedene Möglichkeiten, die auf die schnelle ins leben gerufen worden. 
 
 
 
