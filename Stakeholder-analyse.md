@@ -1,14 +1,18 @@
 Stakeholder 
 -> Einzelperson oder Organisation, die ein Anrecht, ein Anteil, einen Anspruch oder ein Interesse auf ein bzw. an einem System oder an dessen Merkmale hat, die ihren Erfordernisse und Erwartungen entsprechen.
 
-Interne -> Mitarbeiter, Berater 
-Externe -> Externe Auftraggeber, Politik, Staat, Vereine, Presse ( Radio, Fernsehen, Medien 
+Interne -> Projektleitung, Entwickler  
 
+Externe -> Dienstleistungsanbieter,Dienstleistungsabnehmer, Politik, Vereine, Presse ( Radio, Fernsehen, Medien) 
 
+Im ersten Schritt geht es darum die Einstellung der einzelnen Stakeholder darzustellen. Hierbei unterschiedet man die folgenden drei Möglichkeiten:
+- Positiv 
+- Neutral 
+- Negativ 
 
+Zu den positiv eingestellten Stakeholdern gehört die Projektleitung, da sie das Projekt eingeständig initiiert, plant und umsetzt. Das Ziel der Projektleitung besteht darin, das Projekt unter der verwendung des zu Verfügung gestellten Budgets Termin gerecht und positiv abzuschließen. Die weiteren positiven Stakeholder, die Dienstleistungsanbieter so wie die Dienstleistungsabnehmer. Diese Art von Stakeholder profitiert maßgeblich von dem Erfolg der Projekts. 
 
-– identifizieren der wirklichen interessen der Stakeholder (wer sind die Stakeholder und was sind ihre eigentlichen Interessen?)
-Stakeholder (ist ein Konzept)
-– Gruppe von Menschen die ein gemeinsames Gruppenmerkmal ausweisen
-– sie haben ein gemeinsames Interesse in einem System
-– in Bezug auf: Konzeption, Design, Implementierung, Wartung, Artefakt
+Der Rest der sich im Projekt befindenden Stakeholder kann als neutral eingeordnet werden. Diese Stakeholder profitieren nicht besonderes an dem Erfolg der Projekts. Zusätzlich werden diese bei einem Misserfolg nicht negativ beeinträchtigt. 
+
+ 
+ 
