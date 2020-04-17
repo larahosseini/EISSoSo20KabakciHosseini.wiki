@@ -1,6 +1,9 @@
 Stakeholder 
 -> Einzelperson oder Organisation, die ein Anrecht, ein Anteil, einen Anspruch oder ein Interesse auf ein bzw. an einem System oder an dessen Merkmale hat, die ihren Erfordernisse und Erwartungen entsprechen.
 
+Interne -> Mitarbeiter, Berater 
+Externe -> Externe Auftraggeber, Politik, Staat, Vereine, Presse ( Radio, Fernsehen, Medien 
+
 
 
 
