@@ -1,0 +1,4 @@
+- Zeitmangel
+- räumliche Trennung durch Corona
+- Menschen nehmen Hilfe nicht an
+- Kriegen nichts von unserer App mit
