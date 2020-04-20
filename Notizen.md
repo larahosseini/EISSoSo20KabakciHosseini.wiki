@@ -24,4 +24,17 @@ Bespiel: Als Kassierer im Supermarkt muss man den Warencode von Zucchini wissen,
 - worauf wir geachtet haben?
 - welche Merkmale gab es? 
 - unterteilen, digital Produkte? 
+
+# Nutzungskontextanalyse 
+- Definition 
+- Benutzer, Stakeholder 
+- Artefakte 
+- Was es für Aufgaben gibt? 
+- verschiedene Kontexte beschreiben, Pfleger,ältere Menschen
+
+# Proof of concept 
+- Glossar Medieninformatik 
+- Idee Architektur?
+- https://ilias.th-koeln.de/goto.php?target=crs_1179701&amp;client_id=ILIAS_FH_Koeln
+
  
