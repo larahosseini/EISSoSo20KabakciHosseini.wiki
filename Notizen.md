@@ -19,4 +19,9 @@
 - Unterscheiden zwischen Organisation und Unternehmen  
 - Erfordernisse spielen eine Rolle -> Folie? Als spezifischer Benutzer muss man X wissen/verfügbar haben, um Y entscheiden/tun zu können.
 Bespiel: Als Kassierer im Supermarkt muss man den Warencode von Zucchini wissen, um den Zucchini-Einkaufswunsch des aktuellen Kunden an der Kasse korrekt zu berechnen und zu verbuchen.
+
+# Marktanalyse 
+- worauf wir geachtet haben?
+- welche Merkmale gab es? 
+- unterteilen, digital Produkte? 
  
