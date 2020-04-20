@@ -39,7 +39,7 @@ Bespiel: Als Kassierer im Supermarkt muss man den Warencode von Zucchini wissen,
 - Risikoanalyse 
 - Emails verschicken, Kritisch?
 
-# Domänmodell
+# Domänenmodell
 - noch ein weiteres Erstellen, Anwendungsobjekt?
 - Element = Konzept 
 - Beziehungen zwischen den Konzepten 
