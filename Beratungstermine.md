@@ -36,5 +36,15 @@ Bespiel: Als Kassierer im Supermarkt muss man den Warencode von Zucchini wissen,
 - Glossar Medieninformatik 
 - Idee Architektur?
 - https://ilias.th-koeln.de/goto.php?target=crs_1179701&amp;client_id=ILIAS_FH_Koeln
+- Risikoanalyse 
+- Emails verschicken, Kritisch?
+
+# Domänmodell
+- noch ein weiteres Erstellen, Anwendungsobjekt?
+- Element = Konzept 
+- Beziehungen zwischen den Konzepten 
+- Probleme identifizieren 
+- Soziale Isolationen 
+- Kanten beschriften 
 
  
