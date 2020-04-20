@@ -10,7 +10,7 @@
 - Kontaktdaten sind keine Anwendung 
 - Anwendungsobjekt 
 
-# Beratungstermin zum Expose 2
+# Beratungstermin 2 
 # Stakeholder 
 - Politik? Stadtrat, Stadt Köln weitere Stakeholder https://www.stadt-koeln.de/politik-und-verwaltung/dezernate/index.html
 - Presse, öffentlich rechtliche, Private, WDR, Kölnerstadtanzeiger, RTL
