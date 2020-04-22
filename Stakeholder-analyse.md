@@ -3,7 +3,7 @@ Stakeholder
 
 Interne -> Projektleitung, Entwickler  
 
-Externe -> Dienstleistungsanbieter, Dienstleistungsabnehmer, Politik, Vereine, Presse ( Radio, Fernsehen, Medien) 
+Externe -> Dienstleistungsanbieter, Dienstleistungsabnehmer, Politik Dr. Harald Rau Dezernat V - Soziales, Umwelt, Gesundheit und Wohnen, Vereine, Presse Öffentlich rechtlichen, Private Sender( Radio, Fernsehen, Medien) 
 
 Im ersten Schritt geht es darum die Einstellung der einzelnen Stakeholder darzustellen. Hierbei unterschiedet man die folgenden drei Möglichkeiten:
 - Positiv 
@@ -23,4 +23,7 @@ Da wir keine negativ eingestellten Stakeholder in diesem Projekt haben, verwende
 
 Die Projektleitung sowie die Dienstleistungsanbieter und -abnehmer sind positiv dem Projekt gegenüber gestimmt und haben ebenfalls einen hohen Einfluss auf dieses. Aus diesem Grund werden diese eng gemanaged. Diese Stakeholder fungieren als Keyplayer/Unterstützer und können das Projekt weit voran bringen. Aus diesem Grund können sie im Projekt mitbestimmen und werden regelmäßig über das Projekt und dessen Verlauf informiert. Zusätzlich werden diese aktiv in das Projektmarketing mit einbezogen.
 Alle sonstigen Stakeholder haben eine neutrale Einstellung zu dem Projekt und einen als niedrig zu bewertenden Einfluss. Aus diesem Grund gehören diese ggf. ausschl. über die neusten Entwicklungen oder Entscheidungen informiert, dazu können Statusberichte oder Projektberichte dienen. Abgesehen von den Entwicklern kann in diesem Fall auch die Information dieser Stakeholder außer Acht gelassen werden.
+
+
+
  
