@@ -1,1 +1,1 @@
-[Expose Covid-19.pdf](https://github.com/larahosseini/EISSoSo20KabakciHosseini/files/4515086/Expose.Covid-19.pdf)
+![Expose Covid-19](https://user-images.githubusercontent.com/33312802/79964522-1ff9b300-848b-11ea-92d0-a6d125f6c65b.jpg)
