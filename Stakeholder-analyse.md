@@ -10,7 +10,7 @@ Im ersten Schritt geht es darum die Einstellung der einzelnen Stakeholder darzus
 - Neutral 
 - Negativ 
 
-Zu den positiv eingestellten Stakeholdern gehört die Projektleitung, da sie das Projekt eingeständig initiiert, plant und umsetzt. Das Ziel der Projektleitung besteht darin, das Projekt unter der verwendung des zu Verfügung gestellten Budgets Termin gerecht und positiv abzuschließen. Die weiteren positiven Stakeholder, die Dienstleistungsanbieter so wie die Dienstleistungsabnehmer. Diese Art von Stakeholder profitiert maßgeblich von dem Erfolg der Projekts. 
+Zu den positiv eingestellten Stakeholdern gehört die Projektleitung, da sie das Projekt eingeständig initiiert, plant und umsetzt. Das Ziel der Projektleitung besteht darin, das Projekt unter der verwendung des zu Verfügung gestellten Budgets Termin gerecht und positiv abzuschließen. Die weiteren positiven Stakeholder, die Dienstleistungsanbieter so wie die Dienstleistungsabnehmer. Diese Art von Stakeholder profitiert maßgeblich von dem Erfolg des Projekts. 
 
 Der Rest der sich im Projekt befindenden Stakeholder kann als neutral eingeordnet werden. Diese Stakeholder profitieren nicht besonderes an dem Erfolg der Projekts. Zusätzlich werden diese bei einem Misserfolg nicht negativ beeinträchtigt. 
 
