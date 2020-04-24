@@ -1,1 +1,1 @@
-![](https://github.com/larahosseini/EISSoSo20KabakciHosseini/blob/master/Nutzungskontextanalyse.pdf)
+Nutzungskontextanalyse.pdf
