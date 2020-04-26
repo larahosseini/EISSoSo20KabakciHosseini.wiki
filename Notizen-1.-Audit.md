@@ -16,13 +16,13 @@ Die Stakeholder ausarbeiten, kann man aus dem Wiki entnehmen.
 Bei unserer Marktanalyse haben wir darauf geachtet, welche Angebote gibt es schon. Darin haben wir unterschieden in Digital und nicht Digital. Es gibt einige Angebote die auf die schnelle ins leben gerufen wurden. 
 
 # Alleinstellungsmerkmal 
-Angabe der Dringlichkeit
-Einfache Benutzeroberfläche
-Einkauf tätigen
-Apotheken Gang
-Mit dem Haustier raus oder zum Tierarzt
-Arztbesuche
-Hilfe in der Wohnung, zum Beispiel Einrichtung von Unterhaltungsprogrammen
-Unterhaltungsmedien besorgen, wie Bücher oder Brettspiele
+* Angabe der Dringlichkeit
+* Einfache Benutzeroberfläche
+* Einkauf tätigen
+* Apotheken Gang
+* Mit dem Haustier raus oder zum Tierarzt
+* Arztbesuche
+* Hilfe in der Wohnung, zum Beispiel Einrichtung von Unterhaltungsprogrammen
+* Unterhaltungsmedien besorgen, wie Bücher oder Brettspiele
 
 # Architekturdiagramm 
