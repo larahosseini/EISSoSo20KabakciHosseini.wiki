@@ -17,6 +17,12 @@ Das allgemeine Ziel liegt darin eine Platform zu schaffen welche den Menschen in
 
 # Nichtfunktionale Anforderungen
 1. Die Speicherung und Weitergabe der Daten ist DSGVO-konform
+2. Die Anwendung ist mit JAVA-FX entwickelt und wird über NodeJS betrieben.
+3. Die Benutzerführung ist Deutsch.
+4. Das System gibt die gespeicherten Objekte wie Datum im deutschen Format aus.
+5. Das System führt die Anfrage des Benutzers innerhalb von 5 Sekunden aus.
+6. Die Systemverfügbarkeit liegt abgesehen von Wartungs- und Releasezeiten bei 99,99%.
+7. 
 
 
 
