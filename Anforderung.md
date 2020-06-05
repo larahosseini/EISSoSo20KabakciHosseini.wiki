@@ -45,11 +45,3 @@ Die Wesentlichen Rahmenbedingungen liegen in der Erfüllung der geltenden deutsc
 9. Der Test der Anwendung ist über automatisierte Unit-Tests abgedeckt. Die Testabdeckung liegt bei mind. 90%.
 10. Die Eingaben des Users werden auf Format und Plausibilität validiert.
 11. Die Eingabe von nicht plausiblen Daten über den User führt nicht zu Abbrüchen der Anwendung, sondern zur Ausgabe eines Hinweistextes.
-
-
-
-
-
-Was ist eine Anforderung?
-
-– user needs (Erwartungen, Bedürfnisse, Wünsche, schwer zu ermitteln, zwischen den Zeilen lesen)
