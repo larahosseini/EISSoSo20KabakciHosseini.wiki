@@ -19,7 +19,7 @@ Das System verhält sich stochastisch, da die Nutzung des Systems bei jeder Epid
 
 Im allgemeinen wird das System als stabil betrachtet, da kleine bzw. normale Änderungen an dem System bzw. der Parameter zu keinen kritischen Auswirkungen führt.
 
-## Grenzen und Rahmenbedingungen
+# Grenzen und Rahmenbedingungen
 Die Wesentlichen Rahmenbedingungen liegen in der Erfüllung der geltenden deutschen und europäischen Gesetze, insbesondere der Datenschutzgrundverordnung. Außerdem sind die Funktionen nur so lange nutzbar, wie keine erweiterten Maßnahmen wie Ausgangsbeschränkungen oder Kontaktverbote erfolgen. Durch die Bewerbung der Anwendung muss sichergestellt werden, dass die Nutzerzahlen entsprechend hoch sind. Eine generelle Bereitschaft der helfenden User zur Unterstützung der Risikogruppen im Maßgeblich für den Erfolg der Anwendung.
 
 # Funktionale Anforderungen
