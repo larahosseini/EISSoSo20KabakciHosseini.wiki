@@ -4,7 +4,7 @@ Das allgemeine Ziel liegt darin eine Platform zu schaffen welche den Menschen in
 # Beschreibung
 Über die Anwendung soll dem bereits registrierten und verifizierten User die Möglichkeit geschaffen werden konkrete Anfragen wie bspw. das erledigen von Einkäufen über eine Art Forum zu teilen. Diese Anfragen können wiederum von registrierten und verifizieren Usern angenommen und erledigt werden. 
 
-## Primäre Benutzer
+# Primäre Benutzer
 Die primären Benutzer des Systems sind die Covid-19 Risikogruppen.
 Zusätzlich fungieren die helfenden User als primäre Benutzer.
 
