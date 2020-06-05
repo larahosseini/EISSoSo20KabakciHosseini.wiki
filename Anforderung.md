@@ -6,11 +6,11 @@ Das allgemeine Ziel liegt darin eine Platform zu schaffen welche den Menschen in
 # Beschreibung
 Über die Anwendung soll dem bereits registrierten und verifizierten User die Möglichkeit geschaffen werden konkrete Anfragen wie bspw. das erledigen von Einkäufen über eine Art Forum zu teilen. Diese Anfragen können wiederum von registrierten und verifizieren Usern angenommen und erledigt werden. 
 
-## Primäre Nutzer
+## Primäre Benutzer
+Die primären Benutzer des Systems sind die Covid-19 Risikogruppen. Zusätzlich fungieren die helfenden User als primäre Benutzer.
 
 ## Grenzen und Rahmenbedingungen
-
-
+Die Wesentlichen Rahmenbedingungen liegen in der Erfüllung der geltenden deutschen und europäischen Gesetze, insbesondere der Datenschutzgrundverordnung. Außerdem sind die Funktionen nur so lange nutzbar, wie keine erweiterten Maßnahmen wie Ausgangsbeschränkungen oder Kontaktverbote erfolgen. Durch die Bewerbung der Anwendung muss sichergestellt werden, dass die Nutzerzahlen entsprechend hoch sind.
 
 # Funktionale Anforderungen
 1. Jeder User registriert sich mit Hilfe von E-Mail-Adresse und Passwort sowie persönlichen Daten.
@@ -44,7 +44,6 @@ Soll-Zustand
 Was ist eine Anforderung?
 
 – Identifizierung immer aus 3 kognitiven Perspektiven:
-– primärer Benutzer
 – Eigenschaften des Systems
 – welche Einschränkungen/Rahmenbedingungen kommen von den Stakeholdern?
 – user needs (Erwartungen, Bedürfnisse, Wünsche, schwer zu ermitteln, zwischen den Zeilen lesen)
