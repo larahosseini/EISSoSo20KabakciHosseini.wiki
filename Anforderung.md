@@ -1,8 +1,16 @@
 # Zielsetzung
 Das allgemeine Ziel liegt darin eine Platform zu schaffen welche den Menschen in der derzeitigen Covid-19 Pandemie ermöglicht Hilfe bei der Bewältigung von alltäglichen Aufgaben zu erhalten.
 
+# Geschäfts- und Systemziele
+
 # Beschreibung
 Über die Anwendung soll dem bereits registrierten und verifizierten User die Möglichkeit geschaffen werden konkrete Anfragen wie bspw. das erledigen von Einkäufen über eine Art Forum zu teilen. Diese Anfragen können wiederum von registrierten und verifizieren Usern angenommen und erledigt werden. 
+
+## Primäre Nutzer
+
+## Grenzen und Rahmenbedingungen
+
+
 
 # Funktionale Anforderungen
 1. Jeder User registriert sich mit Hilfe von E-Mail-Adresse und Passwort sowie persönlichen Daten.
@@ -19,22 +27,24 @@ Das allgemeine Ziel liegt darin eine Platform zu schaffen welche den Menschen in
 1. Die Speicherung und Weitergabe der Daten ist DSGVO-konform
 2. Die Anwendung ist mit JAVA-FX entwickelt und wird über NodeJS betrieben.
 3. Die Benutzerführung ist Deutsch.
-4. Das System gibt die gespeicherten Objekte wie Datum im deutschen Format aus.
-5. Das System führt die Anfrage des Benutzers innerhalb von 5 Sekunden aus.
-6. Die Systemverfügbarkeit liegt abgesehen von Wartungs- und Releasezeiten bei 99,99%.
-7. 
+4. Das System gibt die gespeicherten Objekte wie Datum in den gängigen deutschen Formaten aus.
+5. Das System führt die Anfrage des Benutzers innerhalb von 5 Sekunden aus, auch bei einer Last von 200 gleichzeitigen Zugriffen.
+6. Die Systemverfügbarkeit liegt abgesehen von Wartungs- und Releasezeiten bei 99,99%. 
+7. Ein Neustart der Anwendung ist innerhalb von 30 Sekunden durchführbar.
+8. Bei Änderungen der Versionen sind Roolback-Szenarien definiert. Insbesondere ein kurzfristiges Deployment einer vorangegangen Version.
+9. Der Test der Anwendung ist über automatisierte Unit-Tests abgedeckt. Die Testabdeckung liegt bei mind. 90%.
+10. Die Eingaben des Users werden auf Format und Plausibilität validiert.
+11. Die Eingabe von nicht plausiblen Daten über den User führt nicht zu Abbrüchen der Anwendung, sondern zur Ausgabe eines Hinweistextes.
+
+Soll-Zustand
 
 
 
 
 Was ist eine Anforderung?
-– Beschreibt das „Was“, aber niemals das „Wie“!
-– Def. Nach IEEE 610.12: Eine Anforderung ist eine Bedingung oder Fähigkeit/Möglichkeit in die sich
-ein System einfügen muss
-– Grenzen und Rahmenbedingungen, Geschäfts- Systemziele
+
 – Identifizierung immer aus 3 kognitiven Perspektiven:
 – primärer Benutzer
 – Eigenschaften des Systems
 – welche Einschränkungen/Rahmenbedingungen kommen von den Stakeholdern?
-– functionale und qualitative Anforderungen
 – user needs (Erwartungen, Bedürfnisse, Wünsche, schwer zu ermitteln, zwischen den Zeilen lesen)
