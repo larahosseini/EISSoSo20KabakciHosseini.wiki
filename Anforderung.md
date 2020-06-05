@@ -10,3 +10,4 @@ ein System einfügen muss
 – welche Einschränkungen/Rahmenbedingungen kommen von den Stakeholdern?
 – functionale und qualitative Anforderungen
 – user needs (Erwartungen, Bedürfnisse, Wünsche, schwer zu ermitteln, zwischen den Zeilen lesen)
+
