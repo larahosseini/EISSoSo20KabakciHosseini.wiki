@@ -1,1 +1,1 @@
-![Klassendiagramm-3](https://user-images.githubusercontent.com/33312802/83877093-38234a00-a73a-11ea-8a9b-ca0312af7a25.png)
+![Klassendiagramm html](https://user-images.githubusercontent.com/33312802/83975642-191ce780-a8f5-11ea-85fb-d9b96d18b2c9.png)
