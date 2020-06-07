@@ -1,5 +1,5 @@
 ### 1. Informationen über die Hilfeleistungen (was bieten wir den Menschen an)
-<p> 1.1 Eine Hilfeleistung soll gefunden werden <br>
+**<p> 1.1 Eine Hilfeleistung soll gefunden werden <br>**
 1.1.1 Es müssen Hilfeleistungen suchbar sein <br>
 1.1.2 Hilfeleistungen können navigierbar sein </p>
 
