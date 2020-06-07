@@ -3,6 +3,8 @@
 *  1.1.1 Es müssen Hilfeleistungen suchbar sein
 *  1.1.2 Hilfeleistungen können navigierbar sein
 
+***
+
 *  1.2. Informationen müssen ausgebaut werden und vorhanden sein
 *  1.2.1 Registrierte Nutzer sollen Beiträge verfassen
 *  1.2.2 Registrierte Nutzer können Beiträge kommentieren
